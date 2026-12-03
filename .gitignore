@@ -1,0 +1,62 @@
+# ============================================================
+# Smart File Organizer: .gitignore
+# Goal: commit only what a reviewer needs; keep generated,
+# personal and machine-specific files out of the repository.
+# ============================================================
+
+# --- Python: compiled files and caches (regenerated automatically) ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Python: virtual environments (each person creates their own) ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Python: packaging output (created by `pip install -e .`) ---
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# --- Secrets and local configuration (never commit these) ---
+.env
+.env.*
+*.key
+*.pem
+
+# --- This project: runtime output ---
+# Fake messy folder created by scripts/make_sample_data.py
+sample_data/
+# Activity logs written by the tool (a default log appears in the working directory)
+*.log
+
+# --- Operating system clutter ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Editors and IDEs ---
+.vscode/
+.idea/
+*.swp
+*~
+
+# Generated copy of every doc + all source (150 KB duplicate; rebuild with
+# `python scripts/build_handbook.py` whenever you want it locally).
+docs/COMPLETE_PROJECT_REFERENCE.md
+# Personal study plan and build log.
+docs/DAILY_PROGRESS.md
+
+# Optional: also keep the tutorial-style learning guide private by removing
+# the leading "#" on the next line. (Many reviewers prefer a repo without it.)
+docs/LEARNING_GUIDE.md
+
+docs/LOGIC_AND_DESIGN_DECISIONS.md
