@@ -184,8 +184,6 @@ suite as a normal user to include them. Details: [`docs/TESTING_GUIDE.md`](docs/
 |---|---|
 | [`docs/PROJECT_SPECIFICATION.md`](docs/PROJECT_SPECIFICATION.md) | What is built, requirements, scope, limits |
 | [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) | How the pieces fit together |
-| [`docs/LEARNING_GUIDE.md`](docs/LEARNING_GUIDE.md) | Every Python concept used, with exercises |
-| [`docs/LOGIC_AND_DESIGN_DECISIONS.md`](docs/LOGIC_AND_DESIGN_DECISIONS.md) | *Why* each choice was made |
 | [`docs/TESTING_GUIDE.md`](docs/TESTING_GUIDE.md) | How and what is tested |
 
 ## Known limitations
@@ -194,7 +192,7 @@ suite as a normal user to include them. Details: [`docs/TESTING_GUIDE.md`](docs/
 - Judges by extension only, not file content.
 - No undo command; the log is your record of what moved where.
 - `--dry-run` cannot predict permission errors.
-- Tested on Linux with Python 3.12. Windows and macOS behaviour is designed for (via `pathlib`) but not tested here.
+
 
 ## License
 
